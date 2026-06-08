@@ -1,11 +1,11 @@
 const musicList = [
     {
-        "letter": "S",
+        "letter": "Z",
         "image": "https://5.imimg.com/data5/XY/DI/MY-3054459/single-drum.jpg",
         "audio": "./sounds/kick.wav"
     },
     {
-        "letter": "U",
+        "letter": "A",
         "image": "https://media.istockphoto.com/id/1172928362/photo/red-drum-with-stick.jpg?s=612x612&w=0&k=20&c=iZvr-UuP_f_8QekpjOMr1VU_Ez3mrdN0o4wFwelOaxI=",
         "audio": "./sounds/snare.wav"
     },
@@ -15,17 +15,17 @@ const musicList = [
         "audio": "./sounds/clap.wav"
     },
     {
-        "letter": "A",
+        "letter": "E",
         "image": "https://img.freepik.com/premium-photo/single-snare-drum-isolated-white-background_941600-88460.jpg",
         "audio": "./sounds/tom.wav"
     },
     {
-        "letter": "I",
+        "letter": "E",
         "image": "https://5.imimg.com/data5/XY/DI/MY-3054459/single-drum.jpg",
         "audio": "./sounds/ride.wav"
     },
     {
-        "letter": "L",
+        "letter": "R",
         "image": "https://media.istockphoto.com/id/186875718/photo/silver-chrome-snare-drum-with-sticks-instrument-on-white-background.jpg?s=612x612&w=0&k=20&c=K9hq3AfrfM2yk7LNpxVjw7zBE5c4wUnnm8GbKIxe3ek=",
         "audio": "./sounds/openhat.wav"
     }
